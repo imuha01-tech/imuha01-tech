@@ -10,10 +10,14 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=imuha01-tech&label=Profile%20Views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/imuha01-tech?label=Followers&style=flat&color=0e75b6" />
-  <img src="https://img.shields.io/badge/Location-Pakistan-green?style=flat" />
-  <img src="https://img.shields.io/badge/Status-Open_To_Work-brightgreen?style=flat" />
+  <b>BSCS Student • Lahore Garrison University • Aspiring Software Developer</b><br/>
+  <i>Focused on Web Development, AI Websites & Real Projects</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web_Development-00D4FF?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Projects-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open_to_Internships-00C853?style=for-the-badge" />
 </p>
 
 ---
