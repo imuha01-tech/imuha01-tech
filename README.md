@@ -46,8 +46,6 @@ const awais = {
 
 - **AI Website + Chatbot** — Modern website with AI chatbot (HTML, CSS, JS, OpenAI API)
 - **Food Delivery System** — Dispatch & Tracking Engine (C++, DSA)
-- **Cafeteria Bill Splitter** — Assembly Language Terminal App (Assembly 8086)
-- **ODRAVIK** — Faceless YouTube Documentary Channel (Content, SEO)
 
 ---
 
@@ -92,14 +90,21 @@ const awais = {
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **AI Website + Chatbot** | Smart website that talks to users | HTML, CSS, JS, OpenAI API |
-| **Food Delivery System** | Dispatch & tracking engine | C++, DSA |
-| **Cafeteria Bill Splitter** | Terminal app for bill splitting | Assembly 8086 |
-| **ODRAVIK** | Faceless YouTube documentary channel | Content, SEO |
+#### 🤖 AI Website + Chatbot
+> A modern website where the chatbot actually helps visitors — not just a demo.
+>
+> **✨ What makes it unique:** Built for real clients, answers from your own business data, clean responsive design.
+>
+> `HTML` `CSS` `JavaScript` `OpenAI API` `WordPress`
 
-> Add your repo links here after you upload projects.
+#### 🍔 Food Delivery Dispatch & Tracking Engine
+> A real dispatch system — orders come in, riders get assigned, deliveries get tracked live.
+>
+> **✨ What makes it unique:** Built from scratch in C++ using only Data Structures & Algorithms — no frameworks, pure logic.
+>
+> `C++` `DSA` `OOP` `File Handling`
+
+> Add your repo links here after you upload these projects.
 
 ---
 
